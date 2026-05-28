@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>OPTIONS — Premium Luxury Perfumes</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- PRELOADER -->
+  <div id="preloader">
+    <div class="preloader-inner">
+      <div class="preloader-ring"></div>
+      <div class="preloader-ring"></div>
+      <div class="preloader-ring"></div>
+      <span class="preloader-text">OPTIONS</span>
+    </div>
+  </div>
+
+  <!-- NAVBAR -->
+  <nav id="navbar">
+    <div class="nav-container">
+      <a href="#hero" class="nav-logo">OPTION</a>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-menu" id="navMenu">
+        <li><a href="#hero" class="nav-link active">Home</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#analyzer" class="nav-link">Notes</a></li>
+        <li><a href="#services" class="nav-link">Shop</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- HERO SECTION -->
+  <section id="hero">
+    <div class="hero-bg">
+      <img src="https://i.postimg.cc/xCcTdndF/image.png" alt="Premium Perfume" class="hero-img hero-img-desktop active">
+      <img src="https://i.postimg.cc/HWrVY4cD/image.png" alt="Premium Perfume" class="hero-img hero-img-mobile">
+      <div class="hero-overlay"></div>
+      <div class="hero-glow"></div>
+    </div>
+    <div class="hero-content">
+      <p class="hero-tag">Luxury Redefined</p>
+      <h1 class="hero-title">OPTION<span>S</span></h1>
+      <p class="hero-subtitle">The art of fragrance, crafted for the extraordinary.</p>
+      <button class="hero-btn" id="heroDiscoverBtn">Discover Yours</button>
+    </div>
+    <div class="scroll-indicator">
+      <div class="mouse">
+        <div class="mouse-wheel"></div>
+      </div>
+      <span>Scroll</span>
+    </div>
+  </section>
+
+  <!-- ABOUT SECTION -->
+  <section id="about">
+    <div class="about-container">
+      <div class="section-tag">Our Story</div>
+      <h2 class="section-title">The Essence of <span>Luxury</span></h2>
+      <p class="about-text">
+        At OPTIONS, we believe that a fragrance is more than a scent — it is an identity. 
+        Each perfume is meticulously crafted from the world's finest ingredients, blending 
+        tradition with modern artistry to create unforgettable olfactory experiences.
+      </p>
+      <div class="about-stats">
+        <div class="stat-item">
+          <span class="stat-number" data-target="150">0</span><span class="stat-plus">+</span>
+          <span class="stat-label">Premium Scents</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-number" data-target="40">0</span><span class="stat-plus">+</span>
+          <span class="stat-label">Countries</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-number" data-target="500">0</span><span class="stat-plus">K+</span>
+          <span class="stat-label">Happy Clients</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- AI PERFUME ANALYZER SECTION -->
+  <section id="analyzer">
+    <div class="analyzer-container">
+      <div class="section-tag">AI Powered</div>
+      <h2 class="section-title">AI Perfume Analyzer</h2>
+      <p class="section-subtitle">Discover the fragrance that matches your personality.</p>
+
+      <div class="analyzer-cta-card">
+        <div class="cta-orb">
+          <div class="cta-ring"></div>
+          <div class="cta-ring"></div>
+          <div class="cta-ring"></div>
+          <div class="cta-core"></div>
+        </div>
+        <h3 class="cta-title">Analyze with AI</h3>
+        <p class="cta-desc">Answer 10 questions and our AI will find your perfect fragrance match.</p>
+        <button class="cta-btn" id="openAnalyzerBtn">Start Analysis</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES SECTION -->
+  <section id="services">
+    <div class="services-container">
+      <div class="section-tag">What We Offer</div>
+      <h2 class="section-title">Our Services</h2>
+      <div class="services-grid">
+        <div class="service-card">
+          <div class="service-icon">
+            <svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2"><path d="M32 4c-4 8-12 12-12 24a12 12 0 0024 0C44 16 36 12 32 4z"/><path d="M24 48h16"/><path d="M28 52h8"/><path d="M26 56h12"/></svg>
+          </div>
+          <h3 class="service-title">Luxury Perfumes</h3>
+          <p class="service-desc">Handcrafted fragrances using the rarest ingredients sourced from around the globe.</p>
+        </div>
+        <div class="service-card">
+          <div class="service-icon">
+            <svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2"><circle cx="32" cy="32" r="28"/><path d="M32 12v20l14 8"/></svg>
+          </div>
+          <h3 class="service-title">Long Lasting</h3>
+          <p class="service-desc">Engineered for endurance — our scents stay with you from dawn to dusk.</p>
+        </div>
+        <div class="service-card">
+          <div class="service-icon">
+            <svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2"><path d="M8 48l24-32 24 32"/><path d="M16 44h32"/><circle cx="32" cy="36" r="4"/></svg>
+          </div>
+          <h3 class="service-title">Imported Collections</h3>
+          <p class="service-desc">Exclusive imports from Paris, Milan, and the world's perfume capitals.</p>
+        </div>
+        <div class="service-card">
+          <div class="service-icon">
+            <svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2"><path d="M32 4l6 12h14l-11 8 4 14-13-9-13 9 4-14-11-8h14z"/></svg>
+          </div>
+          <h3 class="service-title">Personalized</h3>
+          <p class="service-desc">AI-powered recommendations tailored to your unique personality and style.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer id="footer">
+    <div class="footer-container">
+      <div class="footer-brand">
+        <span class="footer-logo">OPTION</span>
+        <p class="footer-tagline">The art of fragrance, crafted for the extraordinary.</p>
+      </div>
+      <div class="footer-socials">
+        <a href="#" class="social-link" aria-label="Instagram">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="5"/><circle cx="17.5" cy="6.5" r="1.5" fill="currentColor" stroke="none"/></svg>
+        </a>
+        <a href="#" class="social-link" aria-label="Twitter">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M23 3a10.9 10.9 0 01-3.14 1.53A4.48 4.48 0 0012 7.5v1A10.66 10.66 0 013 4s-4 9 5 13a11.64 11.64 0 01-7 2c9 5 20 0 20-11.5a4.5 4.5 0 00-.08-.83A7.72 7.72 0 0023 3z"/></svg>
+        </a>
+        <a href="#" class="social-link" aria-label="Facebook">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/></svg>
+        </a>
+        <a href="#" class="social-link" aria-label="YouTube">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22.54 6.42a2.78 2.78 0 00-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 00-1.94 2A29 29 0 001 11.75a29 29 0 00.46 5.33A2.78 2.78 0 003.4 19.1c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 001.94-2 29 29 0 00.46-5.25 29 29 0 00-.46-5.43z"/><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02" fill="currentColor" stroke="none"/></svg>
+        </a>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 OPTIONS. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- FULL-SCREEN AI ANALYZER MODAL -->
+  <div class="analyzer-modal" id="analyzerModal">
+    <div class="modal-inner">
+
+      <button class="modal-close" id="modalCloseBtn">&times;</button>
+
+      <!-- Questions -->
+      <div class="modal-questions" id="modalQuestions">
+
+        <div class="mq-block" data-step="1">
+          <div class="mq-progress"><div class="mq-bar"></div></div>
+          <span class="mq-number">01 / 10</span>
+          <h3 class="mq-title">What is your gender?</h3>
+          <div class="mq-options">
+            <button class="mq-btn" data-value="Male">Male</button>
+            <button class="mq-btn" data-value="Female">Female</button>
+            <button class="mq-btn" data-value="Other">Other</button>
+          </div>
+        </div>
+
+        <div class="mq-block" data-step="2">
+          <div class="mq-progress"><div class="mq-bar"></div></div>
+          <span class="mq-number">02 / 10</span>
+          <h3 class="mq-title">Your daily lifestyle?</h3>
+          <div class="mq-options">
+            <button class="mq-btn" data-value="Office Professional">Office</button>
+            <button class="mq-btn" data-value="Student">School</button>
+            <button class="mq-btn" data-value="College Life">College</button>
+            <button class="mq-btn" data-value="Fitness Enthusiast">Gym</button>
+            <button class="mq-btn" data-value="Nightlife Lover">Party</button>
+          </div>
+        </div>
+
+        <div class="mq-block" data-step="3">
+          <div class="mq-progress"><div class="mq-bar"></div></div>
+          <span class="mq-number">03 / 10</span>
+          <h3 class="mq-title">Preferred fragrance type?</h3>
+          <div class="mq-options">
+            <button class="mq-btn" data-value="Sweet">Sweet</button>
+            <button class="mq-btn" data-value="Woody">Woody</button>
+            <button class="mq-btn" data-value="Fresh">Fresh</button>
+            <button class="mq-btn" data-value="Smoky">Smoky</button>
+            <button class="mq-btn" data-value="Floral">Floral</button>
+          </div>
+        </div>
+
+        <div class="mq-block" data-step="4">
+          <div class="mq-progress"><div class="mq-bar"></div></div>
+          <span class="mq-number">04 / 10</span>
+          <h3 class="mq-title">Your personality?</h3>
+          <div class="mq-options">
+            <button class="mq-btn" data-value="Bold">Bold</button>
+            <button class="mq-btn" data-value="Calm">Calm</button>
+            <button class="mq-btn" data-value="Romantic">Romantic</button>
+            <button class="mq-btn" data-value="Energetic">Energetic</button>
+            <button class="mq-btn" data-value="Elegant">Elegant</button>
+          </div>
+        </div>
+
+        <div class="mq-block" data-step="5">
+          <div class="mq-progress"><div class="mq-bar"></div></div>
+          <span class="mq-number">05 / 10</span>
+          <h3 class="mq-title">What season do you wear perfume most?</h3>
+          <div class="mq-options">
+            <button class="mq-btn" data-value="Spring">Spring</button>
+            <button class="mq-btn" data-value="Summer">Summer</button>
+            <button class="mq-btn" data-value="Autumn">Autumn</button>
+            <button class="mq-btn" data-value="Winter">Winter</button>
+            <button class="mq-btn" data-value="All Year">All Year</button>
+          </div>
+        </div>
+
+        <div class="mq-block" data-step="6">
+          <div class="mq-progress"><div class="mq-bar"></div></div>
+          <span class="mq-number">06 / 10</span>
+          <h3 class="mq-title">What time of day do you prefer to wear fragrance?</h3>
+          <div class="mq-options">
+            <button class="mq-btn" data-value="Morning">Morning</button>
+            <button class="mq-btn" data-value="Afternoon">Afternoon</button>
+            <button class="mq-btn" data-value="Evening">Evening</button>
+            <button class="mq-btn" data-value="Night">Night</button>
+          </div>
+        </div>
+
+        <div class="mq-block" data-step="7">
+          <div class="mq-progress"><div class="mq-bar"></div></div>
+          <span class="mq-number">07 / 10</span>
+          <h3 class="mq-title">Which note family appeals to you most?</h3>
+          <div class="mq-options">
+            <button class="mq-btn" data-value="Citrus">Citrus</button>
+            <button class="mq-btn" data-value="Spicy">Spicy</button>
+            <button class="mq-btn" data-value="Aquatic">Aquatic</button>
+            <button class="mq-btn" data-value="Gourmand">Gourmand</button>
+            <button class="mq-btn" data-value="Powdery">Powdery</button>
+          </div>
+        </div>
+
+        <div class="mq-block" data-step="8">
+          <div class="mq-progress"><div class="mq-bar"></div></div>
+          <span class="mq-number">08 / 10</span>
+          <h3 class="mq-title">How strong should the sillage be?</h3>
+          <div class="mq-options">
+            <button class="mq-btn" data-value="Subtle">Subtle (Skin Scent)</button>
+            <button class="mq-btn" data-value="Moderate">Moderate</button>
+            <button class="mq-btn" data-value="Strong">Strong</button>
+            <button class="mq-btn" data-value="Beast Mode">Beast Mode</button>
+          </div>
+        </div>
+
+        <div class="mq-block" data-step="9">
+          <div class="mq-progress"><div class="mq-bar"></div></div>
+          <span class="mq-number">09 / 10</span>
+          <h3 class="mq-title">What occasion do you need this for?</h3>
+          <div class="mq-options">
+            <button class="mq-btn" data-value="Daily Wear">Daily Wear</button>
+            <button class="mq-btn" data-value="Date Night">Date Night</button>
+            <button class="mq-btn" data-value="Special Event">Special Event</button>
+            <button class="mq-btn" data-value="Work">Work</button>
+            <button class="mq-btn" data-value="Casual">Casual</button>
+          </div>
+        </div>
+
+        <div class="mq-block" data-step="10">
+          <div class="mq-progress"><div class="mq-bar"></div></div>
+          <span class="mq-number">10 / 10</span>
+          <h3 class="mq-title">What matters most in a perfume?</h3>
+          <div class="mq-options">
+            <button class="mq-btn" data-value="Longevity">Longevity</button>
+            <button class="mq-btn" data-value="Uniqueness">Uniqueness</button>
+            <button class="mq-btn" data-value="Compliment Getter">Compliment Getter</button>
+            <button class="mq-btn" data-value="Projection">Projection</button>
+          </div>
+        </div>
+
+        <div class="mq-analyze-wrapper" id="mqAnalyzeWrapper">
+          <button class="analyze-btn" id="modalAnalyzeBtn">Analyze My Fragrance</button>
+        </div>
+
+      </div>
+
+      <!-- Loading -->
+      <div class="modal-loading" id="modalLoading">
+        <div class="loading-ai-orb">
+          <div class="orb-ring"></div>
+          <div class="orb-ring"></div>
+          <div class="orb-ring"></div>
+          <div class="orb-core"></div>
+        </div>
+
+        <div class="ai-steps" id="aiSteps">
+          <div class="ai-step" data-idx="0"><span class="ai-step-dot"></span> Scanning personality profile...</div>
+          <div class="ai-step" data-idx="1"><span class="ai-step-dot"></span> Analyzing lifestyle patterns...</div>
+          <div class="ai-step" data-idx="2"><span class="ai-step-dot"></span> Decoding fragrance preferences...</div>
+          <div class="ai-step" data-idx="3"><span class="ai-step-dot"></span> Matching scent families...</div>
+          <div class="ai-step" data-idx="4"><span class="ai-step-dot"></span> Finding notes that match your personality...</div>
+          <div class="ai-step" data-idx="5"><span class="ai-step-dot"></span> Cross-referencing luxury database...</div>
+          <div class="ai-step" data-idx="6"><span class="ai-step-dot"></span> Filtering by budget &amp; season...</div>
+          <div class="ai-step" data-idx="7"><span class="ai-step-dot"></span> Identifying perfect base notes...</div>
+          <div class="ai-step" data-idx="8"><span class="ai-step-dot"></span> Scoring fragrance compatibility...</div>
+          <div class="ai-step" data-idx="9"><span class="ai-step-dot"></span> Building your perfect scent profile...</div>
+          <div class="ai-step" data-idx="10"><span class="ai-step-dot"></span> Finalizing recommendation...</div>
+        </div>
+
+        <div class="ai-found-notes" id="aiFoundNotes">
+          <span class="found-label">Notes Found:</span>
+          <div class="found-tags" id="foundTags"></div>
+        </div>
+
+        <div class="loading-bar-track">
+          <div class="loading-bar-fill" id="loadingBar"></div>
+        </div>
+        <p class="loading-percent" id="loadingPercent">0%</p>
+      </div>
+
+      <!-- Result -->
+      <div class="modal-result" id="modalResult">
+        <div class="result-badge">Your Match</div>
+        <div class="result-image">
+          <div class="result-perfume-icon">&#9830;</div>
+        </div>
+        <h3 class="result-name" id="resultName"></h3>
+        <p class="result-notes" id="resultNotes"></p>
+        <p class="result-reason" id="resultReason"></p>
+        <div class="result-price" id="resultPrice"></div>
+        <div class="result-selections" id="resultSelections"></div>
+        <button class="buy-btn">Buy Now</button>
+        <button class="reanalyze-btn" id="reanalyzeBtn">Analyze Again</button>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- PARTICLES CANVAS -->
+  <canvas id="particles"></canvas>
+
+  <script src="script.js"></script>
+</body>
+</html>
